@@ -1,0 +1,776 @@
+[
+  {
+    "id": 1,
+    "hero": "Miya",
+    "role": "gold.svg",
+    "image_hero": "image_1.png"
+  },
+  {
+    "id": 2,
+    "hero": "Balmond",
+    "role": "jung.svg",
+    "image_hero": "image_2.png"
+  },
+  {
+    "id": 3,
+    "hero": "Saber",
+    "role": "jung.svg",
+    "image_hero": "image_3.png"
+  },
+  {
+    "id": 4,
+    "hero": "Alice",
+    "role": "jung.svg",
+    "image_hero": "image_4.png"
+  },
+  {
+    "id": 5,
+    "hero": "Nana",
+    "role": "mid.svg",
+    "image_hero": "image_5.png"
+  },
+  {
+    "id": 6,
+    "hero": "Tigreal",
+    "role": "roam.svg",
+    "image_hero": "image_6.png"
+  },
+  {
+    "id": 7,
+    "hero": "Alucard",
+    "role": "jung.svg",
+    "image_hero": "image_7.png"
+  },
+  {
+    "id": 8,
+    "hero": "Karina",
+    "role": "jung.svg",
+    "image_hero": "image_8.png"
+  },
+  {
+    "id": 9,
+    "hero": "Akai",
+    "role": "roam.svg",
+    "image_hero": "image_9.png"
+  },
+  {
+    "id": 10,
+    "hero": "Franco",
+    "role": "roam.svg",
+    "image_hero": "image_10.png"
+  },
+  {
+    "id": 11,
+    "hero": "Bane",
+    "role": "jung.svg",
+    "image_hero": "image_11.png"
+  },
+  {
+    "id": 12,
+    "hero": "Bruno",
+    "role": "gold.svg",
+    "image_hero": "image_12.png"
+  },
+  {
+    "id": 13,
+    "hero": "Clint",
+    "role": "gold.svg",
+    "image_hero": "image_13.png"
+  },
+  {
+    "id": 14,
+    "hero": "Rafaela",
+    "role": "roam.svg",
+    "image_hero": "image_14.png"
+  },
+  {
+    "id": 15,
+    "hero": "Eudora",
+    "role": "mid.svg",
+    "image_hero": "image_15.png"
+  },
+  {
+    "id": 16,
+    "hero": "Zilong",
+    "role": "exp.svg",
+    "image_hero": "image_16.png"
+  },
+  {
+    "id": 17,
+    "hero": "Fanny",
+    "role": "jung.svg",
+    "image_hero": "image_17.png"
+  },
+  {
+    "id": 18,
+    "hero": "Layla",
+    "role": "gold.svg",
+    "image_hero": "image_18.png"
+  },
+  {
+    "id": 19,
+    "hero": "Minotaur",
+    "role": "roam.svg",
+    "image_hero": "image_19.png"
+  },
+  {
+    "id": 20,
+    "hero": "Lolita",
+    "role": "roam.svg",
+    "image_hero": "image_20.png"
+  },
+  {
+    "id": 21,
+    "hero": "Hayabusa",
+    "role": "jung.svg",
+    "image_hero": "image_21.png"
+  },
+  {
+    "id": 22,
+    "hero": "Freya",
+    "role": "exp.svg",
+    "image_hero": "image_22.png"
+  },
+  {
+    "id": 23,
+    "hero": "Gord",
+    "role": "mid.svg",
+    "image_hero": "image_23.png"
+  },
+  {
+    "id": 24,
+    "hero": "Natalia",
+    "role": "roam.svg",
+    "image_hero": "image_24.png"
+  },
+  {
+    "id": 25,
+    "hero": "Kagura",
+    "role": "mid.svg",
+    "image_hero": "image_25.png"
+  },
+  {
+    "id": 26,
+    "hero": "Chou",
+    "role": "exp.svg",
+    "image_hero": "image_26.png"
+  },
+  {
+    "id": 27,
+    "hero": "Sun",
+    "role": "exp.svg",
+    "image_hero": "image_27.png"
+  },
+  {
+    "id": 28,
+    "hero": "Alpha",
+    "role": "jung.svg",
+    "image_hero": "image_28.png"
+  },
+  {
+    "id": 29,
+    "hero": "Ruby",
+    "role": "exp.svg",
+    "image_hero": "image_29.png"
+  },
+  {
+    "id": 30,
+    "hero": "Yi Sun-shin",
+    "role": "jung.svg",
+    "image_hero": "image_30.png"
+  },
+  {
+    "id": 31,
+    "hero": "Moskov",
+    "role": "gold.svg",
+    "image_hero": "image_31.png"
+  },
+  {
+    "id": 32,
+    "hero": "Johnson",
+    "role": "roam.svg",
+    "image_hero": "image_32.png"
+  },
+  {
+    "id": 33,
+    "hero": "Cyclops",
+    "role": "mid.svg",
+    "image_hero": "image_33.png"
+  },
+  {
+    "id": 34,
+    "hero": "Estes",
+    "role": "roam.svg",
+    "image_hero": "image_34.png"
+  },
+  {
+    "id": 35,
+    "hero": "Hilda",
+    "role": "exp.svg",
+    "image_hero": "image_35.png"
+  },
+  {
+    "id": 36,
+    "hero": "Aurora",
+    "role": "mid.svg",
+    "image_hero": "image_36.png"
+  },
+  {
+    "id": 37,
+    "hero": "Lapu-lapu",
+    "role": "exp.svg",
+    "image_hero": "image_37.png"
+  },
+  {
+    "id": 38,
+    "hero": "Vexana",
+    "role": "mid.svg",
+    "image_hero": "image_38.png"
+  },
+  {
+    "id": 39,
+    "hero": "Roger",
+    "role": "jung.svg",
+    "image_hero": "image_39.png"
+  },
+  {
+    "id": 40,
+    "hero": "Karrie",
+    "role": "gold.svg",
+    "image_hero": "image_40.png"
+  },
+  {
+    "id": 41,
+    "hero": "Gatotkaca",
+    "role": "roam.svg",
+    "image_hero": "image_41.png"
+  },
+  {
+    "id": 42,
+    "hero": "Harley",
+    "role": "jung.svg",
+    "image_hero": "image_42.png"
+  },
+  {
+    "id": 43,
+    "hero": "Irithel",
+    "role": "gold.svg",
+    "image_hero": "image_43.png"
+  },
+  {
+    "id": 44,
+    "hero": "Grock",
+    "role": "roam.svg",
+    "image_hero": "image_44.png"
+  },
+  {
+    "id": 45,
+    "hero": "Argus",
+    "role": "exp.svg",
+    "image_hero": "image_45.png"
+  },
+  {
+    "id": 46,
+    "hero": "Odette",
+    "role": "mid.svg",
+    "image_hero": "image_46.png"
+  },
+  {
+    "id": 47,
+    "hero": "Lancelot",
+    "role": "jung.svg",
+    "image_hero": "image_47.png"
+  },
+  {
+    "id": 48,
+    "hero": "Diggie",
+    "role": "roam.svg",
+    "image_hero": "image_48.png"
+  },
+  {
+    "id": 49,
+    "hero": "Hylos",
+    "role": "roam.svg",
+    "image_hero": "image_49.png"
+  },
+  {
+    "id": 50,
+    "hero": "Zhask",
+    "role": "mid.svg",
+    "image_hero": "image_50.png"
+  },
+  {
+    "id": 51,
+    "hero": "Helcurt",
+    "role": "jung.svg",
+    "image_hero": "image_51.jpeg"
+  },
+  {
+    "id": 52,
+    "hero": "Pharsa",
+    "role": "mid.svg",
+    "image_hero": "image_52.png"
+  },
+  {
+    "id": 53,
+    "hero": "Lesley",
+    "role": "gold.svg",
+    "image_hero": "image_53.png"
+  },
+  {
+    "id": 54,
+    "hero": "Jawhead",
+    "role": "exp.svg",
+    "image_hero": "image_54.png"
+  },
+  {
+    "id": 55,
+    "hero": "Angela",
+    "role": "roam.svg",
+    "image_hero": "image_55.png"
+  },
+  {
+    "id": 56,
+    "hero": "Gusion",
+    "role": "jung.svg",
+    "image_hero": "image_56.png"
+  },
+  {
+    "id": 57,
+    "hero": "Valir",
+    "role": "mid.svg",
+    "image_hero": "image_57.png"
+  },
+  {
+    "id": 58,
+    "hero": "Martis",
+    "role": "jung.svg",
+    "image_hero": "image_58.png"
+  },
+  {
+    "id": 59,
+    "hero": "Uranus",
+    "role": "exp.svg",
+    "image_hero": "image_59.png"
+  },
+  {
+    "id": 60,
+    "hero": "Hanabi",
+    "role": "gold.svg",
+    "image_hero": "image_60.png"
+  },
+  {
+    "id": 61,
+    "hero": "Chang'e",
+    "role": "mid.svg",
+    "image_hero": "image_61.png"
+  },
+  {
+    "id": 62,
+    "hero": "Kaja",
+    "role": "roam.svg",
+    "image_hero": "image_62.png"
+  },
+  {
+    "id": 63,
+    "hero": "Selena",
+    "role": "mid.svg",
+    "image_hero": "image_63.png"
+  },
+  {
+    "id": 64,
+    "hero": "Aldous",
+    "role": "exp.svg",
+    "image_hero": "image_64.png"
+  },
+  {
+    "id": 65,
+    "hero": "Claude",
+    "role": "gold.svg",
+    "image_hero": "image_65.png"
+  },
+  {
+    "id": 66,
+    "hero": "Vale",
+    "role": "mid.svg",
+    "image_hero": "image_66.png"
+  },
+  {
+    "id": 67,
+    "hero": "Leomord",
+    "role": "jung.svg",
+    "image_hero": "image_67.png"
+  },
+  {
+    "id": 68,
+    "hero": "Lunox",
+    "role": "mid.svg",
+    "image_hero": "image_68.png"
+  },
+  {
+    "id": 69,
+    "hero": "Hanzo",
+    "role": "jung.svg",
+    "image_hero": "image_69.png"
+  },
+  {
+    "id": 70,
+    "hero": "Belerick",
+    "role": "roam.svg",
+    "image_hero": "image_70.png"
+  },
+  {
+    "id": 71,
+    "hero": "Kimmy",
+    "role": "mid.svg",
+    "image_hero": "image_71.png"
+  },
+  {
+    "id": 72,
+    "hero": "Thamuz",
+    "role": "exp.svg",
+    "image_hero": "image_72.png"
+  },
+  {
+    "id": 73,
+    "hero": "Harith",
+    "role": "gold.svg",
+    "image_hero": "image_73.png"
+  },
+  {
+    "id": 74,
+    "hero": "Minshitar",
+    "role": "exp.svg",
+    "image_hero": "image_74.png"
+  },
+  {
+    "id": 75,
+    "hero": "Kadita",
+    "role": "mid.svg",
+    "image_hero": "image_75.png"
+  },
+  {
+    "id": 76,
+    "hero": "Faramis",
+    "role": "mid.svg",
+    "image_hero": "image_76.png"
+  },
+  {
+    "id": 77,
+    "hero": "Badang",
+    "role": "roam.svg",
+    "image_hero": "image_77.png"
+  },
+  {
+    "id": 78,
+    "hero": "Kufra",
+    "role": "roam.svg",
+    "image_hero": "image_78.png"
+  },
+  {
+    "id": 79,
+    "hero": "Granger",
+    "role": "gold.svg",
+    "image_hero": "image_79.png"
+  },
+  {
+    "id": 80,
+    "hero": "Guinevere",
+    "role": "exp.svg",
+    "image_hero": "image_80.png"
+  },
+  {
+    "id": 81,
+    "hero": "Esmeralda",
+    "role": "exp.svg",
+    "image_hero": "image_81.png"
+  },
+  {
+    "id": 82,
+    "hero": "Terizla",
+    "role": "exp.svg",
+    "image_hero": "image_82.png"
+  },
+  {
+    "id": 83,
+    "hero": "X.Borg",
+    "role": "exp.svg",
+    "image_hero": "image_83.png"
+  },
+  {
+    "id": 84,
+    "hero": "Ling",
+    "role": "jung.svg",
+    "image_hero": "image_84.jpeg"
+  },
+  {
+    "id": 85,
+    "hero": "Dyrroth",
+    "role": "exp.svg",
+    "image_hero": "image_85.png"
+  },
+  {
+    "id": 86,
+    "hero": "Lylia",
+    "role": "mid.svg",
+    "image_hero": "image_86.png"
+  },
+  {
+    "id": 87,
+    "hero": "Baxia",
+    "role": "jung.svg",
+    "image_hero": "image_87.png"
+  },
+  {
+    "id": 88,
+    "hero": "Masha",
+    "role": "exp.svg",
+    "image_hero": "image_88.png"
+  },
+  {
+    "id": 89,
+    "hero": "Wanwan",
+    "role": "gold.svg",
+    "image_hero": "image_89.png"
+  },
+  {
+    "id": 90,
+    "hero": "Silvana",
+    "role": "exp.svg",
+    "image_hero": "image_90.png"
+  },
+  {
+    "id": 91,
+    "hero": "Cecilion",
+    "role": "mid.svg",
+    "image_hero": "image_91.png"
+  },
+  {
+    "id": 92,
+    "hero": "Carmila",
+    "role": "roam.svg",
+    "image_hero": "image_92.png"
+  },
+  {
+    "id": 93,
+    "hero": "Atlas",
+    "role": "roam.svg",
+    "image_hero": "image_93.png"
+  },
+  {
+    "id": 94,
+    "hero": "Popol & Kupa",
+    "role": "jung.svg",
+    "image_hero": "image_94.png"
+  },
+  {
+    "id": 95,
+    "hero": "Yu Zhong",
+    "role": "exp.svg",
+    "image_hero": "image_95.png"
+  },
+  {
+    "id": 96,
+    "hero": "Luo Yi",
+    "role": "mid.svg",
+    "image_hero": "image_96.png"
+  },
+  {
+    "id": 97,
+    "hero": "Beneddeta",
+    "role": "exp.svg",
+    "image_hero": "image_97.png"
+  },
+  {
+    "id": 98,
+    "hero": "Khaleed",
+    "role": "exp.svg",
+    "image_hero": "image_98.png"
+  },
+  {
+    "id": 99,
+    "hero": "Barats",
+    "role": "jung.svg",
+    "image_hero": "image_99.png"
+  },
+  {
+    "id": 100,
+    "hero": "Brody",
+    "role": "gold.svg",
+    "image_hero": "image_100.png"
+  },
+  {
+    "id": 101,
+    "hero": "Yve",
+    "role": "mid.svg",
+    "image_hero": "image_101.png"
+  },
+  {
+    "id": 102,
+    "hero": "Mathilda",
+    "role": "roam.svg",
+    "image_hero": "image_102.png"
+  },
+  {
+    "id": 103,
+    "hero": "Paquito",
+    "role": "exp.svg",
+    "image_hero": "image_103.png"
+  },
+  {
+    "id": 104,
+    "hero": "Gloo",
+    "role": "exp.svg",
+    "image_hero": "image_104.png"
+  },
+  {
+    "id": 105,
+    "hero": "Beatrix",
+    "role": "gold.svg",
+    "image_hero": "image_105.png"
+  },
+  {
+    "id": 106,
+    "hero": "Phoveus",
+    "role": "exp.svg",
+    "image_hero": "image_106.png"
+  },
+  {
+    "id": 107,
+    "hero": "Natan",
+    "role": "gold.svg",
+    "image_hero": "image_107.png"
+  },
+  {
+    "id": 108,
+    "hero": "Aulus",
+    "role": "jung.svg",
+    "image_hero": "image_108.png"
+  },
+  {
+    "id": 109,
+    "hero": "Aamon",
+    "role": "jung.svg",
+    "image_hero": "image_109.png"
+  },
+  {
+    "id": 110,
+    "hero": "Valentina",
+    "role": "mid.svg",
+    "image_hero": "image_110.png"
+  },
+  {
+    "id": 111,
+    "hero": "Edith",
+    "role": "exp.svg",
+    "image_hero": "image_111.png"
+  },
+  {
+    "id": 112,
+    "hero": "Floryn",
+    "role": "roam.svg",
+    "image_hero": "image_112.png"
+  },
+  {
+    "id": 113,
+    "hero": "Yin",
+    "role": "jung.svg",
+    "image_hero": "image_113.png"
+  },
+  {
+    "id": 114,
+    "hero": "Melissa",
+    "role": "gold.svg",
+    "image_hero": "image_114.png"
+  },
+  {
+    "id": 115,
+    "hero": "Xavier",
+    "role": "mid.svg",
+    "image_hero": "image_115.png"
+  },
+  {
+    "id": 116,
+    "hero": "Julian",
+    "role": "jung.svg",
+    "image_hero": "image_116.png"
+  },
+  {
+    "id": 117,
+    "hero": "Fredrin",
+    "role": "jung.svg",
+    "image_hero": "image_117.png"
+  },
+  {
+    "id": 118,
+    "hero": "Joy",
+    "role": "jung.svg",
+    "image_hero": "image_118.png"
+  },
+  {
+    "id": 119,
+    "hero": "Novaria",
+    "role": "mid.svg",
+    "image_hero": "image_119.png"
+  },
+  {
+    "id": 120,
+    "hero": "Arlot",
+    "role": "exp.svg",
+    "image_hero": "image_120.png"
+  },
+  {
+    "id": 121,
+    "hero": "Ixia",
+    "role": "gold.svg",
+    "image_hero": "image_121.png"
+  },
+  {
+    "id": 122,
+    "hero": "Nolan",
+    "role": "jung.svg",
+    "image_hero": "image_122.png"
+  },
+  {
+    "id": 123,
+    "hero": "Cici",
+    "role": "exp.svg",
+    "image_hero": "image_123.png"
+  },
+  {
+    "id": 124,
+    "hero": "Chip",
+    "role": "roam.svg",
+    "image_hero": "image_124.png"
+  },
+  {
+    "id": 125,
+    "hero": "Zhuxin",
+    "role": "mid.svg",
+    "image_hero": "image_125.png"
+  },
+  {
+    "id": 126,
+    "hero": "Suyou",
+    "role": "jung.svg",
+    "image_hero": "image_126.png"
+  },
+  {
+    "id": 127,
+    "hero": "Lukas",
+    "role": "jung.svg",
+    "image_hero": "image_127.png"
+  },
+  {
+    "id": 128,
+    "hero": "Kalea",
+    "role": "roam.svg",
+    "image_hero": "image_128.png"
+  },
+  {
+    "id": 129,
+    "hero": "Zetian",
+    "role": "mid.svg",
+    "image_hero": "image_129.png"
+  }
+]
